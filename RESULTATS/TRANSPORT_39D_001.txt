@@ -1,0 +1,34 @@
+=== TRANSPORT DES ROTATIONS EN DIMENSION 39 ===
+
+Dimension ambiante : 39
+Dimension du sous-espace : 26
+Nombre de generateurs : 78
+Rang de X : 26
+Rang du projecteur P : 26
+
+=== TRANSPORT ===
+Formule : A39 = X*A*(X.T*X)^(-1)*X.T
+Nombre de matrices 39x39 : 78
+Rang des 78 matrices transportees : 78
+Restriction exacte au sous-espace : True
+Image contenue dans le sous-espace : True
+Action nulle sur le complement orthogonal : True
+
+=== METRIQUE TRANSPORTEE ===
+Rang de la metrique G39 : 26
+Symetrie exacte : True
+Condition infinitesimale metrique : True
+
+=== CROCHETS ===
+Crochets controles : 6084
+Relations exactes conservees : True
+
+=== COMMUTATION AVEC LES ACTIONS 39D ===
+xyz : True
+xzy : False
+yxz : False
+yzx : False
+zxy : False
+zyx : False
+
+=== FIN ===
