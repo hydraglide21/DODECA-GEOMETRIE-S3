@@ -1,0 +1,205 @@
+=== COMMUTANT GLOBAL ET METRIQUE INVARIANTE ===
+
+Dimension de l'espace : 26
+Nombre de paires : 13
+Rang de la metrique invariante : 26
+Determinant metrique non nul : True
+Metrique definie positive (mineurs principaux) : True
+Invariance sous les six actions : True
+
+=== COMMUTANT GLOBAL ===
+Nombre de generateurs construits : 169
+Rang des 169 generateurs : 169
+Commutation de chaque generateur avec les six actions : True
+
+Liste des blocs non nuls des generateurs :
+G001 : bloc ligne paire 1, colonne paire 1
+G002 : bloc ligne paire 1, colonne paire 2
+G003 : bloc ligne paire 1, colonne paire 3
+G004 : bloc ligne paire 1, colonne paire 4
+G005 : bloc ligne paire 1, colonne paire 5
+G006 : bloc ligne paire 1, colonne paire 6
+G007 : bloc ligne paire 1, colonne paire 7
+G008 : bloc ligne paire 1, colonne paire 8
+G009 : bloc ligne paire 1, colonne paire 9
+G010 : bloc ligne paire 1, colonne paire 10
+G011 : bloc ligne paire 1, colonne paire 11
+G012 : bloc ligne paire 1, colonne paire 12
+G013 : bloc ligne paire 1, colonne paire 13
+G014 : bloc ligne paire 2, colonne paire 1
+G015 : bloc ligne paire 2, colonne paire 2
+G016 : bloc ligne paire 2, colonne paire 3
+G017 : bloc ligne paire 2, colonne paire 4
+G018 : bloc ligne paire 2, colonne paire 5
+G019 : bloc ligne paire 2, colonne paire 6
+G020 : bloc ligne paire 2, colonne paire 7
+G021 : bloc ligne paire 2, colonne paire 8
+G022 : bloc ligne paire 2, colonne paire 9
+G023 : bloc ligne paire 2, colonne paire 10
+G024 : bloc ligne paire 2, colonne paire 11
+G025 : bloc ligne paire 2, colonne paire 12
+G026 : bloc ligne paire 2, colonne paire 13
+G027 : bloc ligne paire 3, colonne paire 1
+G028 : bloc ligne paire 3, colonne paire 2
+G029 : bloc ligne paire 3, colonne paire 3
+G030 : bloc ligne paire 3, colonne paire 4
+G031 : bloc ligne paire 3, colonne paire 5
+G032 : bloc ligne paire 3, colonne paire 6
+G033 : bloc ligne paire 3, colonne paire 7
+G034 : bloc ligne paire 3, colonne paire 8
+G035 : bloc ligne paire 3, colonne paire 9
+G036 : bloc ligne paire 3, colonne paire 10
+G037 : bloc ligne paire 3, colonne paire 11
+G038 : bloc ligne paire 3, colonne paire 12
+G039 : bloc ligne paire 3, colonne paire 13
+G040 : bloc ligne paire 4, colonne paire 1
+G041 : bloc ligne paire 4, colonne paire 2
+G042 : bloc ligne paire 4, colonne paire 3
+G043 : bloc ligne paire 4, colonne paire 4
+G044 : bloc ligne paire 4, colonne paire 5
+G045 : bloc ligne paire 4, colonne paire 6
+G046 : bloc ligne paire 4, colonne paire 7
+G047 : bloc ligne paire 4, colonne paire 8
+G048 : bloc ligne paire 4, colonne paire 9
+G049 : bloc ligne paire 4, colonne paire 10
+G050 : bloc ligne paire 4, colonne paire 11
+G051 : bloc ligne paire 4, colonne paire 12
+G052 : bloc ligne paire 4, colonne paire 13
+G053 : bloc ligne paire 5, colonne paire 1
+G054 : bloc ligne paire 5, colonne paire 2
+G055 : bloc ligne paire 5, colonne paire 3
+G056 : bloc ligne paire 5, colonne paire 4
+G057 : bloc ligne paire 5, colonne paire 5
+G058 : bloc ligne paire 5, colonne paire 6
+G059 : bloc ligne paire 5, colonne paire 7
+G060 : bloc ligne paire 5, colonne paire 8
+G061 : bloc ligne paire 5, colonne paire 9
+G062 : bloc ligne paire 5, colonne paire 10
+G063 : bloc ligne paire 5, colonne paire 11
+G064 : bloc ligne paire 5, colonne paire 12
+G065 : bloc ligne paire 5, colonne paire 13
+G066 : bloc ligne paire 6, colonne paire 1
+G067 : bloc ligne paire 6, colonne paire 2
+G068 : bloc ligne paire 6, colonne paire 3
+G069 : bloc ligne paire 6, colonne paire 4
+G070 : bloc ligne paire 6, colonne paire 5
+G071 : bloc ligne paire 6, colonne paire 6
+G072 : bloc ligne paire 6, colonne paire 7
+G073 : bloc ligne paire 6, colonne paire 8
+G074 : bloc ligne paire 6, colonne paire 9
+G075 : bloc ligne paire 6, colonne paire 10
+G076 : bloc ligne paire 6, colonne paire 11
+G077 : bloc ligne paire 6, colonne paire 12
+G078 : bloc ligne paire 6, colonne paire 13
+G079 : bloc ligne paire 7, colonne paire 1
+G080 : bloc ligne paire 7, colonne paire 2
+G081 : bloc ligne paire 7, colonne paire 3
+G082 : bloc ligne paire 7, colonne paire 4
+G083 : bloc ligne paire 7, colonne paire 5
+G084 : bloc ligne paire 7, colonne paire 6
+G085 : bloc ligne paire 7, colonne paire 7
+G086 : bloc ligne paire 7, colonne paire 8
+G087 : bloc ligne paire 7, colonne paire 9
+G088 : bloc ligne paire 7, colonne paire 10
+G089 : bloc ligne paire 7, colonne paire 11
+G090 : bloc ligne paire 7, colonne paire 12
+G091 : bloc ligne paire 7, colonne paire 13
+G092 : bloc ligne paire 8, colonne paire 1
+G093 : bloc ligne paire 8, colonne paire 2
+G094 : bloc ligne paire 8, colonne paire 3
+G095 : bloc ligne paire 8, colonne paire 4
+G096 : bloc ligne paire 8, colonne paire 5
+G097 : bloc ligne paire 8, colonne paire 6
+G098 : bloc ligne paire 8, colonne paire 7
+G099 : bloc ligne paire 8, colonne paire 8
+G100 : bloc ligne paire 8, colonne paire 9
+G101 : bloc ligne paire 8, colonne paire 10
+G102 : bloc ligne paire 8, colonne paire 11
+G103 : bloc ligne paire 8, colonne paire 12
+G104 : bloc ligne paire 8, colonne paire 13
+G105 : bloc ligne paire 9, colonne paire 1
+G106 : bloc ligne paire 9, colonne paire 2
+G107 : bloc ligne paire 9, colonne paire 3
+G108 : bloc ligne paire 9, colonne paire 4
+G109 : bloc ligne paire 9, colonne paire 5
+G110 : bloc ligne paire 9, colonne paire 6
+G111 : bloc ligne paire 9, colonne paire 7
+G112 : bloc ligne paire 9, colonne paire 8
+G113 : bloc ligne paire 9, colonne paire 9
+G114 : bloc ligne paire 9, colonne paire 10
+G115 : bloc ligne paire 9, colonne paire 11
+G116 : bloc ligne paire 9, colonne paire 12
+G117 : bloc ligne paire 9, colonne paire 13
+G118 : bloc ligne paire 10, colonne paire 1
+G119 : bloc ligne paire 10, colonne paire 2
+G120 : bloc ligne paire 10, colonne paire 3
+G121 : bloc ligne paire 10, colonne paire 4
+G122 : bloc ligne paire 10, colonne paire 5
+G123 : bloc ligne paire 10, colonne paire 6
+G124 : bloc ligne paire 10, colonne paire 7
+G125 : bloc ligne paire 10, colonne paire 8
+G126 : bloc ligne paire 10, colonne paire 9
+G127 : bloc ligne paire 10, colonne paire 10
+G128 : bloc ligne paire 10, colonne paire 11
+G129 : bloc ligne paire 10, colonne paire 12
+G130 : bloc ligne paire 10, colonne paire 13
+G131 : bloc ligne paire 11, colonne paire 1
+G132 : bloc ligne paire 11, colonne paire 2
+G133 : bloc ligne paire 11, colonne paire 3
+G134 : bloc ligne paire 11, colonne paire 4
+G135 : bloc ligne paire 11, colonne paire 5
+G136 : bloc ligne paire 11, colonne paire 6
+G137 : bloc ligne paire 11, colonne paire 7
+G138 : bloc ligne paire 11, colonne paire 8
+G139 : bloc ligne paire 11, colonne paire 9
+G140 : bloc ligne paire 11, colonne paire 10
+G141 : bloc ligne paire 11, colonne paire 11
+G142 : bloc ligne paire 11, colonne paire 12
+G143 : bloc ligne paire 11, colonne paire 13
+G144 : bloc ligne paire 12, colonne paire 1
+G145 : bloc ligne paire 12, colonne paire 2
+G146 : bloc ligne paire 12, colonne paire 3
+G147 : bloc ligne paire 12, colonne paire 4
+G148 : bloc ligne paire 12, colonne paire 5
+G149 : bloc ligne paire 12, colonne paire 6
+G150 : bloc ligne paire 12, colonne paire 7
+G151 : bloc ligne paire 12, colonne paire 8
+G152 : bloc ligne paire 12, colonne paire 9
+G153 : bloc ligne paire 12, colonne paire 10
+G154 : bloc ligne paire 12, colonne paire 11
+G155 : bloc ligne paire 12, colonne paire 12
+G156 : bloc ligne paire 12, colonne paire 13
+G157 : bloc ligne paire 13, colonne paire 1
+G158 : bloc ligne paire 13, colonne paire 2
+G159 : bloc ligne paire 13, colonne paire 3
+G160 : bloc ligne paire 13, colonne paire 4
+G161 : bloc ligne paire 13, colonne paire 5
+G162 : bloc ligne paire 13, colonne paire 6
+G163 : bloc ligne paire 13, colonne paire 7
+G164 : bloc ligne paire 13, colonne paire 8
+G165 : bloc ligne paire 13, colonne paire 9
+G166 : bloc ligne paire 13, colonne paire 10
+G167 : bloc ligne paire 13, colonne paire 11
+G168 : bloc ligne paire 13, colonne paire 12
+G169 : bloc ligne paire 13, colonne paire 13
+
+=== ISOMETRIES : ALGEBRE INFINITESIMALE ===
+Condition exacte : A^T Ginv + Ginv A = 0
+Nombre de coefficients : 169
+Rang du systeme metrique : 91
+Dimension du noyau : 78
+Nombre de generateurs infinitesimaux : 78
+Tous commutent avec les six actions : True
+Tous satisfont la condition metrique : True
+
+=== PREMIERS GENERATEURS INFINITESIMAUX ===
+GENERATEUR INFINITESIMAL 1 :
+Matrix([[0, 0, -1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0], [0, 0, 0, -1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0], [1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0], [0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0], [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0], [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0], [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0], [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0], [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0], [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0], [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0], [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0], [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0], [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0], [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0], [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0], [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0], [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0], [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0], [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0], [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0], [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0], [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0], [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0], [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0], [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]])
+
+GENERATEUR INFINITESIMAL 2 :
+Matrix([[0, 0, 0, 0, -1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0], [0, 0, 0, 0, 0, -1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0], [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0], [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0], [1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0], [0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0], [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0], [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0], [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0], [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0], [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0], [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0], [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0], [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0], [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0], [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0], [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0], [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0], [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0], [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0], [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0], [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0], [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0], [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0], [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0], [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]])
+
+GENERATEUR INFINITESIMAL 3 :
+Matrix([[0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0], [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0], [0, 0, 0, 0, -1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0], [0, 0, 0, 0, 0, -1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0], [0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0], [0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0], [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0], [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0], [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0], [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0], [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0], [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0], [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0], [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0], [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0], [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0], [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0], [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0], [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0], [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0], [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0], [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0], [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0], [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0], [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0], [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]])
+
+=== FIN ===
