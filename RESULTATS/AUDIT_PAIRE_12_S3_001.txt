@@ -1,0 +1,43 @@
+AUDIT EXACT DE LA 12e PAIRE S3
+Colonnes Q : 22 et 23 (indexation Python)
+Rang de Q : 26
+Calcul exact sur Q
+
+ACTION xyz
+Bloc 2x2 : Matrix([[1, 0], [0, 1]])
+Stabilité exacte : True
+Trace : 2
+Déterminant : 1
+
+ACTION xzy
+Bloc 2x2 : Matrix([[1, 0], [0, -1]])
+Stabilité exacte : True
+Trace : 0
+Déterminant : -1
+
+ACTION yxz
+Bloc 2x2 : Matrix([[-1/2, -3/2], [-1/2, 1/2]])
+Stabilité exacte : True
+Trace : 0
+Déterminant : -1
+
+ACTION yzx
+Bloc 2x2 : Matrix([[-1/2, -3/2], [1/2, -1/2]])
+Stabilité exacte : True
+Trace : -1
+Déterminant : 1
+
+ACTION zxy
+Bloc 2x2 : Matrix([[-1/2, 3/2], [-1/2, -1/2]])
+Stabilité exacte : True
+Trace : -1
+Déterminant : 1
+
+ACTION zyx
+Bloc 2x2 : Matrix([[-1/2, 3/2], [1/2, 1/2]])
+Stabilité exacte : True
+Trace : 0
+Déterminant : -1
+
+BILAN : PAIRE 12 STABLE SOUS LES 6 ACTIONS
+Toutes les vérifications sont exactes sur Q.
