@@ -1,0 +1,76 @@
+DODECA-GEOMETRIE-S3
+
+Étude géométrique exacte des champs tensoriels et des symétries S3
+
+1. Objet du projet
+
+Cette recherche porte sur une famille de 39 champs tensoriels symétriques 3×3 à coefficients polynomiaux en trois variables (x,y,z).
+
+L'objectif est d'étudier leur structure algébrique, leurs symétries spatiales, leurs sous-espaces invariants et leurs propriétés géométriques.
+
+2. Action du groupe S3
+
+La convention de transformation étudiée est :
+
+[
+T'(x)=P,T(P^T x),P^T.
+]
+
+Les six permutations spatiales préservent l'espace vectoriel de dimension 39.
+
+3. Décomposition exacte
+
+La représentation obtenue se décompose sous la forme :
+
+[
+V\simeq \mathbf{1}^{\oplus13}\oplus\mathbf{2}^{\oplus13}.
+]
+
+Les vérifications effectuées comprennent :
+
+- les 36 relations de composition ;
+- le sous-espace invariant de dimension 13 ;
+- le projecteur de Reynolds idempotent ;
+- le complément standard de dimension 26 ;
+- la somme directe de dimension totale 39.
+
+4. Les treize champs invariants
+
+Treize champs tensoriels invariants ont été reconstruits exactement.
+
+Pour chacun :
+
+- invariance sous S3 vérifiée ;
+- rang générique égal à 3 ;
+- déterminant calculé ;
+- polynôme caractéristique calculé.
+
+5. Étape suivante
+
+Travail à réaliser : étude des dégénérescences géométriques.
+
+Il s'agira notamment de déterminer :
+
+- les lieux où le déterminant s'annule ;
+- les lieux où le rang tombe à 2 ou moins ;
+- les conditions d'annulation des mineurs d'ordre 2 ;
+- les éventuelles relations géométriques entre les treize champs.
+
+Cette étape n'est pas encore considérée comme calculée.
+
+6. Organisation du dépôt
+
+- "SCRIPTS/" : programmes de calcul.
+- "DONNEES/" : données et bases exactes.
+- "RESULTATS/" : résultats et rapports.
+- "MANIFESTS/" : inventaires et empreintes SHA-256.
+
+7. Règles de conservation
+
+- Aucun écrasement des anciens résultats.
+- Chaque nouvelle version doit être conservée séparément.
+- Les scripts, données d'entrée et sorties doivent être archivés.
+- Les empreintes SHA-256 doivent être conservées lorsqu'elles sont calculées.
+- Toute conclusion doit être distinguée d'une proposition ou d'une hypothèse non vérifiée.
+
+Le but est de construire une archive mathématique reproductible, contrôlable et évolutive.
